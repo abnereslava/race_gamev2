@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrida do Conhecimento</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <div class="container game-container">
+            <aside class="ranking-panel">
+                <h2>Ranking</h2>
+                <h4 id="ranking-objective"></h4>
+                <ul id="ranking-list"></ul>
+            </aside>
+
+            <main class="game-board">
+                <div id="finish-message-container"></div>
+                <div id="confetti-container"></div>
+
+                <div id="question-area">
+                    <p id="current-question">Carregando pergunta...</p>
+                    <div id="timer-bar-container">
+                        <div id="timer-bar"></div>
+                    </div>
+                </div>
+
+                <div id="game-track">
+                    <div class="finish-line"></div>
+                </div>
+            </main>
+        </div>
+
+        <footer class="game-controls">
+            <button id="advanceBtn" class="control-btn btn-avancar">AVANÇAR</button>
+            <button id="retreatBtn" class="control-btn btn-recuar">RECUAR</button>
+            <button id="skipBtn" class="control-btn btn-pular">PULAR</button>
+            <button id="endGameBtn" class="control-btn btn-finalizar">FINALIZAR</button>
+        </footer>
+    </div>
+    
+    <!-- Modal para Ação do Jogador -->
+    <div id="player-action-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title">Escolha um Jogador</h3>
+            <div id="modal-player-list"></div>
+            <button id="modal-all-players-btn">Todos os Jogadores</button>
+        </div>
+    </div>
+
+    <!-- Modal para Confirmação -->
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content">
+            <h3 id="confirm-modal-title">Você tem certeza?</h3>
+            <p id="confirm-modal-text"></p>
+            <div class="modal-buttons">
+                <button id="confirm-ok-btn">Sim</button>
+                <button id="confirm-cancel-btn">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
